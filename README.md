@@ -17,10 +17,6 @@ A Python desktop application that analyzes Python code for errors, complexity, a
 - **Queue**: Manages analysis task queue
 - **LRU Cache**: Caches complexity analysis results for performance
 
-## Screenshot
-
-![DSA Code Analyzer](screenshot.png)
-
 ## Installation
 
 ### Prerequisites
@@ -122,7 +118,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Author
 
-Your Name - [Your GitHub Profile](https://github.com/yourusername)
+Krishna Vishwakarma - https://github.com/kv-creates
 
 ## Support
 
